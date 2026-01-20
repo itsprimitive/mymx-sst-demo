@@ -1,0 +1,19 @@
+{
+  "name": "mymx-sst",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "sst dev",
+    "deploy": "sst deploy",
+    "remove": "sst remove"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.145",
+    "@types/node": "^22.10.0",
+    "sst": "^3.5.0",
+    "typescript": "^5.7.0"
+  },
+  "dependencies": {
+    "mymx": "^0.3.91"
+  }
+}
